@@ -1,0 +1,68 @@
+/* ──────────────── GOOGLE FONTS ──────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+/* ──────────────── RESET & VARIABLES ──────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0b0c10;
+  --surface: #13151c;
+  --card: #1a1d27;
+  --accent: #e50914;
+  --accent2: #f5a623;
+  --text: #f0f0f0;
+  --muted: #8a8fa8;
+  --border: #2a2d3a;
+  --radius: 12px;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ──────────────── SCROLLBAR ──────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+
+/* ──────────────── LIGHT MODE ──────────────── */
+body.light {
+  --bg: #f4f5f9;
+  --surface: #eaecf2;
+  --card: #fff;
+  --text: #111318;
+  --muted: #6b7080;
+  --border: #dde0ea;
+}
+
+/* ──────────────── ANIMATIONS ──────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+/* ──────────────── RESPONSIVE ──────────────── */
+@media(max-width: 600px) {
+  nav { padding: 0 14px; }
+  .section { padding: 18px 14px; }
+  .filters-row { padding: 12px 14px; }
+  .nav-tab { padding: 5px 10px; font-size: 0.78rem; }
+  .modal-stats { grid-template-columns: 1fr 1fr; }
+}
